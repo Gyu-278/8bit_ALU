@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.1\parkgyuho_2021144048\simulation\qsim
+vParkGyuHo_ALU
+Z1 !s100 gYTN^m@mdk3FcQ`Mje]mY1
+Z2 Ic`ZE82?;4ED<fd^kKLo]F2
+Z3 VO3e^MzaL4XM4=NM_3Q]lA2
+Z4 dC:\altera\13.1\parkgyuho_2021144048\simulation\qsim
+Z5 w1775583540
+Z6 8parkgyuho_2021144048_12.vo
+Z7 Fparkgyuho_2021144048_12.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|parkgyuho_2021144048_12.vo|
+Z10 o-work work -O0
+Z11 n@park@gyu@ho_@a@l@u
+!i10b 1
+!s85 0
+Z12 !s108 1775583543.807000
+Z13 !s107 parkgyuho_2021144048_12.vo|
+!s101 -O0
+vParkGyuHo_ALU_vlg_check_tst
+!i10b 1
+Z14 !s100 nCBM]GPBm@b9n;l5EEeCH2
+Z15 I6IY3PO4GBNQ_UjIc]Ncn;1
+Z16 VMMJNS@^?I0GQT0Ed@>P5K1
+R4
+Z17 w1775583539
+Z18 8parkgyuho_2021144048_12.vwf.vt
+Z19 Fparkgyuho_2021144048_12.vwf.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z20 !s108 1775583543.932000
+Z21 !s107 parkgyuho_2021144048_12.vwf.vt|
+Z22 !s90 -work|work|parkgyuho_2021144048_12.vwf.vt|
+!s101 -O0
+R10
+Z23 n@park@gyu@ho_@a@l@u_vlg_check_tst
+vParkGyuHo_ALU_vlg_sample_tst
+!i10b 1
+Z24 !s100 f97hD:aoVnScI[Rek5==:2
+Z25 I51aYD>iSoV>4_h?PCmV7`2
+Z26 VGgDc4i<QRBA=1CYNGV6o=2
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@park@gyu@ho_@a@l@u_vlg_sample_tst
+vParkGyuHo_ALU_vlg_vec_tst
+!i10b 1
+Z28 !s100 i4>_T>U`6?FM1[MlaH[k<1
+Z29 I0hTYBZOe@eZzThoPZclj53
+Z30 VL>W57;>_MO;UNBB`?PVVP1
+R4
+R17
+R18
+R19
+Z31 L0 281
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@park@gyu@ho_@a@l@u_vlg_vec_tst
